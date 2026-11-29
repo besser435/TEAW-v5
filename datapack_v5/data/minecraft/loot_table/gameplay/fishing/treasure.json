@@ -74,15 +74,21 @@
                     "name": "minecraft:nautilus_shell"
                 },
                 {
-                    "weight": 2,
+                    "weight": 3,
                     "type": "minecraft:tag",
                     "name": "teaw_tags:rare_discs",
                     "expand": true
                 },
                 {
-                    "weight": 1,
+                    "weight": 2,
                     "type": "minecraft:tag",
                     "name": "teaw_tags:armor_trims",
+                    "expand": true
+                },
+                {
+                    "weight": 1,
+                    "type": "minecraft:tag",
+                    "name": "teaw_tags:steed_armor",
                     "expand": true
                 }
             ],

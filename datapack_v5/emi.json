@@ -94,7 +94,14 @@
       "jei:/teaw_recipes/the_nether/twisting_vines",
       "jei:/teaw_recipes/the_nether/verdant_froglight",
       "jei:/teaw_recipes/the_nether/warped_nylium",
-      "jei:/teaw_recipes/the_nether/wither_rose"
+      "jei:/teaw_recipes/the_nether/wither_rose",
+      "jei:/teaw_recipes/vanilla_backport/creaking_heart_seed",
+      "jei:/teaw_recipes/vanilla_backport/nautilus_spawn_egg",
+      "jei:/teaw_recipes/vanilla_backport/pale_hanging_moss",
+      "jei:/teaw_recipes/vanilla_backport/pale_moss_block",
+      "jei:/teaw_recipes/vanilla_backport/poplar_sapling",
+      "jei:/teaw_recipes/vanilla_backport/sulfur_cube_spawn_egg",
+      "jei:/teaw_recipes/vanilla_backport/sulfur_spike"
     ]
   }
 }

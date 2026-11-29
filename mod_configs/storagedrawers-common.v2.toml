@@ -189,7 +189,7 @@
 		oreMaterialAllowList = ["aluminum", "constantan", "steel", "uranium", "invar", "tin", "lead", "silver", "platinum", "nickel", "osmium", "bronze", "electrum"]
 		# 
 		# Each allow list entry should be a fully namespaced tag, e.g. c:ingots/copper
-		tagAllowList = []
+		tagAllowList = ["c:nuggets/copper"]
 		# 
 		# Each deny list entry should be a fully namespaced tag, e.g. c:ingots/copper.
 		# All items not on the allow list are denied implicitly.  This can be used to exclude

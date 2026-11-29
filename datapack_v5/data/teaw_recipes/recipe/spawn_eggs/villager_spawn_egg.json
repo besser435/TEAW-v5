@@ -14,7 +14,7 @@
             "item": "minecraft:bone"
         },
         "#": {
-            "item": "minecraft:egg"
+            "tag": "c:eggs"
         },
         "N": {
             "item": "minecraft:nether_star"

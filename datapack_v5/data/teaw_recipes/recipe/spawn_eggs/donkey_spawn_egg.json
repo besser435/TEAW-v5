@@ -20,7 +20,7 @@
             "item": "minecraft:bone"
         },
         "#": {
-            "item": "minecraft:egg"
+            "tag": "c:eggs"
         },
         "D": {
             "item": "minecraft:diamond_block"

@@ -3,7 +3,7 @@
     "category": "misc",
     "pattern": [
         "BSB",
-        "PEP",
+        "P#P",
         "LNL"
     ],
     "key": {
@@ -16,8 +16,8 @@
         "B": {
             "item": "minecraft:bone"
         },
-        "E": {
-            "item": "minecraft:egg"
+        "#": {
+            "tag": "c:eggs"
         },
         "N": {
             "item": "minecraft:nether_star"
