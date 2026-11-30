@@ -25,7 +25,7 @@ maxPartyAllies is set to 8. This means each clan of players (formerly a nation)
 can have 8 parties (towns). This is a bit complicated, as instead of discrete nations, there is now a web of allies. 
 Allies are now on the town level basically instead of the nation level.
 
-Max 10 members per party, 8 allowed allies, for a total of 80 people per nation/clan (i say per clan, but as mentioned, 
+Max 8 members per party, 8 allowed allies, for a total of 64 people per nation/clan (i say per clan, but as mentioned, 
 allies can form a web rather than a nation/town hierarchy).
 
 A player or party can remain inactive for 1 year per `playerClaimsExpirationTime`, upon which their claims will become expired. 
@@ -35,7 +35,7 @@ One day after that, the party is deleted per `partyExpirationTime`.
 
 
 ## Parties cont.
-Unlike claims, parties don't have a claim GUI, but are much more simple than claims.
+Claims GUI is uhhhhhhhh a thing.
 
 
 
@@ -43,18 +43,14 @@ Unlike claims, parties don't have a claim GUI, but are much more simple than cla
 Claims are owned by a party. A party is led by a single player. When a helper for example claims on the party's behalf, they are also
 claiming as the party leader. 
 
-
-
-The claim limit is set to 0 for individuals, but each added party member gets 100 claims. The party leader gets a bonus 24 claims.
-This means you must make a party to be able to claim. 
-
-So for a party with 10 people, the max allowable claims is 1024.
+Each party starts out with a base of 128 claims, plus 64 claims per additional player. So a party with a single person has 128 claims, where a party of 8 players has
+a total of 576 [(7*64) + 128)].
 
 ## Anchor based claims
 This will be on so that there are no tiny claims everywhere, we want large masses
 like we had with towny. 
 
-Each party gets one anchor, with a range of 16 chunks or 256 blocks.
+Each party gets one anchor, with a range of 16 chunks or 256 blocks (in one direction).
 That means every claim of the town must be within 16 chunks of the anchor.
 
 OPAC has no method of ensuring claims are touching, just that they are in range of the anchor. 
