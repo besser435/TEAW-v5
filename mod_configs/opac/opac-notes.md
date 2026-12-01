@@ -54,13 +54,10 @@ Each party gets one anchor, with a range of 16 chunks or 256 blocks (in one dire
 That means every claim of the town must be within 16 chunks of the anchor.
 
 OPAC has no method of ensuring claims are touching, just that they are in range of the anchor. 
-We will enforce in the rules that claims must be one single blob. (this can kind of be enforced
-by making it so the max anchor distance is about the max amount of claims. If you want all of the claims, 
-they need to be in a single blob.)
+We will enforce in the rules that claims must be one single blob. 
 
 ## Ranks
 Ranks let you assign a few key roles to people with the command `/oparties member rank {rank} {player username}`.
-
 
 * `ADMIN`: has near total access to the party and its options. Admins can claim, change config settings, and add or remove players.
 They cannot disband or transfer party ownership.
@@ -68,8 +65,6 @@ They cannot disband or transfer party ownership.
 * `CLAIMER`: as the name states, they can claim and unclaim chunks for the party. 
 * `MEMBER`: the default. You can give this to a player with a higher rank to take away their permissions for example.
 
-## Protections
-By having different player config files, we could ship more default claims. Things like embassy or mob spawner plots. 
 
 ## Groups
 Groups let you bunch certain people and other groups together. Then, when you go to adjust a setting in a claim, you can toggle
@@ -107,7 +102,7 @@ by one chunk, or to move the device that isn't working one block inwards.
 * Parties are what used to be towns
 * Parties can ally with other parties (this means allies are at the town level instead of the nation level)
 * Parties can have 8 allies
-* 10 people allowed per party
+* 8 people allowed per party
 * You can combine groups and sub-configs to create extremely powerful and configurable permissions
 * Claims and parties expire after one year of complete inactivity from a party
 

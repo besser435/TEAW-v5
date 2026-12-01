@@ -21,3 +21,6 @@ gamerule disableRaids false
 gamerule doWardenSpawning false
 gamerule doInsomnia false
 gamerule doPatrolSpawning false
+
+# Added by Vanilla Backport
+gamerule locatorBar false

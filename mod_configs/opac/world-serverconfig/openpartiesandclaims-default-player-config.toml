@@ -113,9 +113,9 @@
 				#When enabled, claimed chunk protection makes an exception for village raids. The protection stops raiders from spawning inside the protected chunks, from entering them and from hurting protectable entities, even if entity protection is turned off.
 				raids = false
 				#When enabled, claimed chunk protection makes an exception for players interacting with players, including combat. Just non-combat interaction can be allowed through an entity exception group (option Interact (Players) by default).
-				playersByPlayers = true
+				playersByPlayers = false
 				#When enabled, claimed chunk protection makes an exception for players being attacked by mobs.
-				playersByMobs = true
+				playersByMobs = false
 				#When enabled, claimed chunk protection makes an exception for players being attacked by non-living entities.
 				playersByOther = true
 				#When enabled, instead of always simply using the direct "Allow Players By Mobs/Other" option for entity attacks/iteractions coming from non-player entities, if the attacking entity (e.g. an arrow) has an owner (e.g. a player), then the entity protection option corresponding to the owner is used (e.g. "Allow Players By Players").
