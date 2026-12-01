@@ -41,6 +41,7 @@ global.RAW_BLOCKED_ITEMS = [
     // RS Controllers
     // Using RS without power, so they are not needed
     '#refinedstorage:controllers',
+    '#refinedstorage:creative_controllers',
 
     // RS autocrafting
     '#refinedstorage:autocrafters',
