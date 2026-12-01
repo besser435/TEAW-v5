@@ -13,11 +13,22 @@ Do the same for wilderness and server claims, and the main config file where stu
 * Set up expired and wilderness claims. Make sure normal claims convert to expired, and test their perms with an alt.
 
 
+
+# TLDR:
+* Parties are what used to be towns
+* Parties can ally with other parties (this means allies are at the town level instead of the nation level)
+* Parties can have 8 allies
+* 8 people allowed per party
+* You can combine groups and sub-configs to create extremely powerful and configurable permissions
+* Claims and parties expire after one year of complete inactivity from a party
+* Party leaders can claim Aero ships, but you should probably just disassemble them in claims when you are not using them
+
+
+
 ## Intro
 If you were a player on TEAW 4, you are familiar with Towny, and its claiming system. For numerous reasons, we have switched to 
 Open Parties and Claims. This is a very different system, but works better for our needs. This guide will walk you through 
 how you can set up OPAC to protect your land.
-
 
 
 ## Parties, towns, and nations
@@ -38,13 +49,13 @@ One day after that, the party is deleted per `partyExpirationTime`.
 Claims GUI is uhhhhhhhh a thing.
 
 
-
 ## Party owned claims
 Claims are owned by a party. A party is led by a single player. When a helper for example claims on the party's behalf, they are also
 claiming as the party leader. 
 
 Each party starts out with a base of 128 claims, plus 64 claims per additional player. So a party with a single person has 128 claims, where a party of 8 players has
 a total of 576 [(7*64) + 128)].
+
 
 ## Anchor based claims
 This will be on so that there are no tiny claims everywhere, we want large masses
@@ -55,6 +66,7 @@ That means every claim of the town must be within 16 chunks of the anchor.
 
 OPAC has no method of ensuring claims are touching, just that they are in range of the anchor. 
 We will enforce in the rules that claims must be one single blob. 
+
 
 ## Ranks
 Ranks let you assign a few key roles to people with the command `/oparties member rank {rank} {player username}`.
@@ -71,11 +83,10 @@ Groups let you bunch certain people and other groups together. Then, when you go
 that setting by that group if you wish. This is useful for creating things like a group of helpers, who can enter a certain claim or 
 bypass a certain permission for example. 
 
-## Ranks
 
 ## Sub-claim Config profiles (mob spawner, embassy, custom, etc)
 Sub-config profiles let you manage claim settings, and each profile can have different settings. You can have different claims with different profiles active.
-The server ships a default profile to players, which can then be modified by them, but its recommended to stick with the defaults. Its a similar to the 
+The server ships a default profile to players, which can then be modified, but its recommended to stick with the defaults. Its a similar to the 
 townblock permission system in Towny. 
 
 Be sure to keep track of any changes you make, as changes are only applied to the profile you currently have selected!
@@ -98,13 +109,14 @@ This is due to how OPAC handles grief protection, and is a feature not a bug™.
 by one chunk, or to move the device that isn't working one block inwards.
 
 
-## TLDR:
-* Parties are what used to be towns
-* Parties can ally with other parties (this means allies are at the town level instead of the nation level)
-* Parties can have 8 allies
-* 8 people allowed per party
-* You can combine groups and sub-configs to create extremely powerful and configurable permissions
-* Claims and parties expire after one year of complete inactivity from a party
+## Aeronautics Claims
+You can claim ships with the "Claim Block" (???) block from the Aeronautics Claims mod. 
+This mod is terrible, you have been warned. A side effect of this is that ony the party leaders can claim ships for party members.
+
+Either have the party leader claim your ship for you (careful, as now its technically owned by the party leader), or what I recommend, 
+convert your ships into blocks when you are not using it so it can be protected by the normal claims.
+
+
 
 
 
