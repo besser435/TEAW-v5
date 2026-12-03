@@ -1,4 +1,4 @@
-maxStructuresPerPlayer = 2
+maxStructuresPerPlayer = 3
 
 maxStructuresPerOperator = 10
 
