@@ -65,7 +65,7 @@
 		#For how long a party (members) can stay completely inactive on the server until it is deleted (in hours). This improves performance for servers running for years.
 		# Default: 720
 		# Range: > 1
-		partyExpirationTime = 8784
+		partyExpirationTime = 4416
 		#How often to check for expired parties in order to remove them (in minutes). The interval is effectively rounded up to a multiple of 10 minutes.
 		# Default: 360
 		# Range: > 10
@@ -143,7 +143,7 @@
 		#For how long a player/party can stay completely inactive on the server until their claims are expired (in hours). This improves performance for servers running for years.
 		# Default: 8760
 		# Range: > 1
-		playerClaimsExpirationTime = 8760
+		playerClaimsExpirationTime = 4392
 		#How often to check for expired player chunk claims in order to remove them (in minutes). The interval is effectively rounded up to a multiple of 10 minutes.
 		# Default: 360
 		# Range: > 10
