@@ -9,6 +9,28 @@ RecipeViewerEvents.removeEntries('item', event => {
     event.remove(toHide);
 });
 
+
+// -- This is for the creative tab, where items will still show up. --
+// -- This lets people know in their test worlds to not use the disabled items. --
+ItemEvents.modifyTooltips(event => {
+    global.RAW_BLOCKED_ITEMS.forEach(entry => {
+        if (!entry.startsWith('#') && !Item.exists(entry)) return;
+
+        event.modify(entry, tooltip => {
+            tooltip.add(
+                Text.of('Item disabled on the TEAW Server.')
+                    .color(0xFF5555)
+            );
+        });
+    });
+
+    if (global.DEV_MODE) {
+        console.info(`Registered disabled item tooltips for ${global.RAW_BLOCKED_ITEMS.length} entries`);
+    }
+});
+
+
+
 // RecipeViewerEvents.addInformation('item', event => {
 // 	event.add('playerplushies:player_plushie', [
 // 		'plushies :3'
