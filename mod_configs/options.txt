@@ -1,0 +1,8 @@
+version:3955
+
+joinedFirstServer:true
+
+key_gui.xaero_open_map:key.keyboard.m
+key_key.mute_microphone:key.keyboard.j
+key_key.kubejs.kubedex:key.keyboard.unknown
+tutorialStep:none
